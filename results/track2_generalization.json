@@ -1,0 +1,225 @@
+{
+  "efficientmpt": {
+    "n_base": 1161473,
+    "n_plugin": 77302,
+    "plugin_pct": 6.655514161758388,
+    "zeroshot": [
+      {
+        "ebn0_db": 3.0,
+        "static_fer": 0.96533203125,
+        "zeroshot_mrb_fer": 0.33447265625
+      },
+      {
+        "ebn0_db": 3.5,
+        "static_fer": 0.93701171875,
+        "zeroshot_mrb_fer": 0.2080078125
+      },
+      {
+        "ebn0_db": 4.0,
+        "static_fer": 0.8720703125,
+        "zeroshot_mrb_fer": 0.10107421875
+      },
+      {
+        "ebn0_db": 4.5,
+        "static_fer": 0.796875,
+        "zeroshot_mrb_fer": 0.05078125
+      }
+    ],
+    "eval": [
+      {
+        "ebn0_db": 2.5,
+        "pure_t1_t2_t3_fer": [
+          0.11083984375,
+          0.05419921875,
+          0.04345703125
+        ],
+        "t3_single_osd1_fer": 0.0341796875
+      },
+      {
+        "ebn0_db": 3.0,
+        "pure_t1_t2_t3_fer": [
+          0.04833984375,
+          0.01904296875,
+          0.01611328125
+        ],
+        "t3_single_osd1_fer": 0.01416015625
+      },
+      {
+        "ebn0_db": 3.5,
+        "pure_t1_t2_t3_fer": [
+          0.0166015625,
+          0.0048828125,
+          0.00244140625
+        ],
+        "t3_single_osd1_fer": 0.001953125
+      },
+      {
+        "ebn0_db": 4.0,
+        "pure_t1_t2_t3_fer": [
+          0.0068359375,
+          0.0029296875,
+          0.00146484375
+        ],
+        "t3_single_osd1_fer": 0.00146484375
+      },
+      {
+        "ebn0_db": 4.5,
+        "pure_t1_t2_t3_fer": [
+          0.0009765625,
+          0.0,
+          0.0
+        ],
+        "t3_single_osd1_fer": 0.0
+      }
+    ]
+  },
+  "foundation": {
+    "static_audit": {
+      "LDPC_N49_K24": {
+        "fer_4db": 0.0771484375,
+        "ber_4db": 0.007354113273322582
+      },
+      "LDPC_N121_K60": {
+        "fer_4db": 0.1787109375,
+        "ber_4db": 0.011783315800130367
+      },
+      "POLAR_N64_K32": {
+        "fer_4db": 0.0810546875,
+        "ber_4db": 0.0047149658203125
+      },
+      "POLAR_N128_K64": {
+        "fer_4db": 0.205078125,
+        "ber_4db": 0.00823211669921875
+      },
+      "BCH_N63_K36": {
+        "fer_4db": 0.1953125,
+        "ber_4db": 0.01402839832007885
+      },
+      "BCH_N63_K45": {
+        "fer_4db": 0.103515625,
+        "ber_4db": 0.005905878264456987
+      },
+      "eBCH(128,64)": {
+        "fer_4db": 0.61328125,
+        "ber_4db": 0.03857421875
+      }
+    },
+    "ood_eval": {
+      "eBCH(128,64)": [
+        {
+          "ebn0_db": 2.5,
+          "pure_t3_fer": 0.03125,
+          "t3_single_osd1_fer": 0.02587890625,
+          "multirnd_abp40_osd1_fer": 0.02197265625,
+          "osd2_fer": 0.01318359375
+        },
+        {
+          "ebn0_db": 3.0,
+          "pure_t3_fer": 0.0107421875,
+          "t3_single_osd1_fer": 0.00830078125,
+          "multirnd_abp40_osd1_fer": 0.00732421875,
+          "osd2_fer": 0.0087890625
+        },
+        {
+          "ebn0_db": 3.5,
+          "pure_t3_fer": 0.00439453125,
+          "t3_single_osd1_fer": 0.00439453125,
+          "multirnd_abp40_osd1_fer": 0.0009765625,
+          "osd2_fer": 0.00048828125
+        },
+        {
+          "ebn0_db": 4.0,
+          "pure_t3_fer": 0.00146484375,
+          "t3_single_osd1_fer": 0.0009765625,
+          "multirnd_abp40_osd1_fer": 0.0,
+          "osd2_fer": 0.0
+        }
+      ],
+      "PAC(128,64)": [
+        {
+          "ebn0_db": 2.5,
+          "pure_t3_fer": 0.0322265625,
+          "t3_single_osd1_fer": 0.02587890625,
+          "multirnd_abp40_osd1_fer": 0.01904296875,
+          "osd2_fer": 0.01318359375
+        },
+        {
+          "ebn0_db": 3.0,
+          "pure_t3_fer": 0.01416015625,
+          "t3_single_osd1_fer": 0.01171875,
+          "multirnd_abp40_osd1_fer": 0.00537109375,
+          "osd2_fer": 0.0078125
+        },
+        {
+          "ebn0_db": 3.5,
+          "pure_t3_fer": 0.00537109375,
+          "t3_single_osd1_fer": 0.00439453125,
+          "multirnd_abp40_osd1_fer": 0.001953125,
+          "osd2_fer": 0.00048828125
+        },
+        {
+          "ebn0_db": 4.0,
+          "pure_t3_fer": 0.00048828125,
+          "t3_single_osd1_fer": 0.00048828125,
+          "multirnd_abp40_osd1_fer": 0.0,
+          "osd2_fer": 0.0
+        }
+      ],
+      "BCH(255,131)": [
+        {
+          "ebn0_db": 3.0,
+          "pure_t3_fer": 0.05029296875,
+          "t3_single_osd1_fer": 0.04150390625,
+          "multirnd_abp40_osd1_fer": 0.02880859375,
+          "osd2_fer": 0.02294921875
+        },
+        {
+          "ebn0_db": 3.5,
+          "pure_t3_fer": 0.0185546875,
+          "t3_single_osd1_fer": 0.015625,
+          "multirnd_abp40_osd1_fer": 0.0078125,
+          "osd2_fer": 0.01123046875
+        },
+        {
+          "ebn0_db": 4.0,
+          "pure_t3_fer": 0.00244140625,
+          "t3_single_osd1_fer": 0.001953125,
+          "multirnd_abp40_osd1_fer": 0.0009765625,
+          "osd2_fer": 0.0
+        },
+        {
+          "ebn0_db": 4.5,
+          "pure_t3_fer": 0.00048828125,
+          "t3_single_osd1_fer": 0.00048828125,
+          "multirnd_abp40_osd1_fer": 0.0,
+          "osd2_fer": 0.0
+        }
+      ]
+    },
+    "bch255_finetuned": [
+      {
+        "ebn0_db": 3.0,
+        "ft_pure_t3_fer": 0.04150390625,
+        "ft_t3_single_osd1_fer": 0.0361328125
+      },
+      {
+        "ebn0_db": 3.5,
+        "ft_pure_t3_fer": 0.01611328125,
+        "ft_t3_single_osd1_fer": 0.01318359375
+      },
+      {
+        "ebn0_db": 4.0,
+        "ft_pure_t3_fer": 0.0009765625,
+        "ft_t3_single_osd1_fer": 0.00048828125
+      },
+      {
+        "ebn0_db": 4.5,
+        "ft_pure_t3_fer": 0.0,
+        "ft_t3_single_osd1_fer": 0.0
+      }
+    ],
+    "foundation_ckpt": "checkpoints/foundation_fcrossmpt_7codes.pt",
+    "plugin_ckpt": "checkpoints/abp_ecct_foundation_T3_r8.pt",
+    "bch255_ft_ckpt": "checkpoints/abp_ecct_foundation_BCH255_ft.pt"
+  }
+}

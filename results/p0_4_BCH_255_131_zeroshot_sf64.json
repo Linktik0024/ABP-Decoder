@@ -1,0 +1,150 @@
+{
+  "code": "BCH(255,131)",
+  "S": 64,
+  "gate_mode": "syn0",
+  "ppv_bounds": {
+    "n": 255,
+    "k": 131,
+    "rate": 0.5137254901960784,
+    "snr_at_fer_1e-2_mc": 1.4270198101711307,
+    "snr_at_fer_1e-3_mc": 1.8371052445799705,
+    "snr_at_fer_1e-4_mc": 2.1580947301854785,
+    "snr_at_fer_1e-3_na": 1.9582268072258298,
+    "snr_at_fer_1e-4_na": 2.301105449628514,
+    "snr_at_fer_1e-3_rcus": 2.1743720738233874,
+    "snr_at_fer_1e-4_rcus": 2.5149483198424236,
+    "curve": [
+      {
+        "ebn0_db": 2.5,
+        "ppv_mc_fer": 4.928707979041391e-06,
+        "ppv_na_fer": 2.077793218261343e-05,
+        "ppv_rcus_fer": 0.00011167657742602471
+      },
+      {
+        "ebn0_db": 3.0,
+        "ppv_mc_fer": 1.8177152652578283e-08,
+        "ppv_na_fer": 1.6139233059680483e-07,
+        "ppv_rcus_fer": 1.6757877945009267e-06
+      },
+      {
+        "ebn0_db": 3.5,
+        "ppv_mc_fer": 1.2563245149183892e-11,
+        "ppv_na_fer": 2.5136920945804856e-10,
+        "ppv_rcus_fer": 8.348164313871421e-09
+      },
+      {
+        "ebn0_db": 4.0,
+        "ppv_mc_fer": 1.1999523870846502e-15,
+        "ppv_na_fer": 4.647168796797598e-14,
+        "ppv_rcus_fer": 1.3438064458298817e-11
+      }
+    ]
+  },
+  "snr_summary": {
+    "sf_pure_t1_fer": {
+      "snr_1e-2": 3.198002079486904,
+      "snr_1e-3": 3.680937171073201,
+      "snr_1e-4": null
+    },
+    "sf_pure_t2_fer": {
+      "snr_1e-2": 3.0621336695254597,
+      "snr_1e-3": null,
+      "snr_1e-4": null
+    },
+    "sf_osd1_fer": {
+      "snr_1e-2": 3.0621336695254597,
+      "snr_1e-3": null,
+      "snr_1e-4": null
+    },
+    "cl_abp40_osd1_fer": {
+      "snr_1e-2": null,
+      "snr_1e-3": null,
+      "snr_1e-4": null
+    },
+    "osd2_fer": {
+      "snr_1e-2": 3.306400574167328,
+      "snr_1e-3": 3.8852753907668864,
+      "snr_1e-4": null
+    },
+    "osd3_fer": {
+      "snr_1e-2": null,
+      "snr_1e-3": null,
+      "snr_1e-4": null
+    },
+    "osd4_mld_fer": {
+      "snr_1e-2": null,
+      "snr_1e-3": null,
+      "snr_1e-4": null
+    }
+  },
+  "curve": [
+    {
+      "ebn0_db": 2.5,
+      "frames": 2048,
+      "sf_pure_t1_fer": 0.0576171875,
+      "sf_pure_t2_fer": 0.03955078125,
+      "sf_osd1_fer": 0.03759765625,
+      "cl_abp40_osd1_fer": 0.18798828125,
+      "osd2_fer": 0.06982421875,
+      "osd3_fer": null,
+      "osd4_mld_fer": null,
+      "trig_rate": 0.185546875,
+      "avg_passes_t1": 13.875,
+      "avg_passes_t2": 17.5625,
+      "avg_ge_t1": 2.0,
+      "avg_ge_t2": 5.6875,
+      "ms_per_frame": 9.34535379656154
+    },
+    {
+      "ebn0_db": 3.0,
+      "frames": 2560,
+      "sf_pure_t1_fer": 0.020703125,
+      "sf_pure_t2_fer": 0.0125,
+      "sf_osd1_fer": 0.0125,
+      "cl_abp40_osd1_fer": 0.09609375,
+      "osd2_fer": 0.027734375,
+      "osd3_fer": null,
+      "osd4_mld_fer": null,
+      "trig_rate": 0.08046875,
+      "avg_passes_t1": 7.15,
+      "avg_passes_t2": 8.475,
+      "avg_ge_t1": 2.0,
+      "avg_ge_t2": 3.325,
+      "ms_per_frame": 3.9539873680041637
+    },
+    {
+      "ebn0_db": 3.5,
+      "frames": 8192,
+      "sf_pure_t1_fer": 0.0032958984375,
+      "sf_pure_t2_fer": 0.0020751953125,
+      "sf_osd1_fer": 0.0020751953125,
+      "cl_abp40_osd1_fer": 0.0330810546875,
+      "osd2_fer": 0.0052490234375,
+      "osd3_fer": null,
+      "osd4_mld_fer": null,
+      "trig_rate": 0.01953125,
+      "avg_passes_t1": 3.25,
+      "avg_passes_t2": 3.4609375,
+      "avg_ge_t1": 2.0,
+      "avg_ge_t2": 2.2109375,
+      "ms_per_frame": 1.4743960934993083
+    },
+    {
+      "ebn0_db": 4.0,
+      "frames": 8192,
+      "sf_pure_t1_fer": 0.0001220703125,
+      "sf_pure_t2_fer": 0.0,
+      "sf_osd1_fer": 0.0,
+      "cl_abp40_osd1_fer": 0.01123046875,
+      "osd2_fer": 0.0006103515625,
+      "osd3_fer": null,
+      "osd4_mld_fer": null,
+      "trig_rate": 0.0064697265625,
+      "avg_passes_t1": 2.4140625,
+      "avg_passes_t2": 2.421875,
+      "avg_ge_t1": 2.0,
+      "avg_ge_t2": 2.0078125,
+      "ms_per_frame": 1.0040125071100192
+    }
+  ]
+}

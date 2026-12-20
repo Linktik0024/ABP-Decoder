@@ -1,0 +1,500 @@
+{
+  "latency_complexity": {
+    "eBCH(128,64)@2.75dB": {
+      "static_b1024": {
+        "ms_per_frame": 0.1657407547099865,
+        "fps": 6033.519044545212,
+        "avg_ge": 0.0,
+        "avg_passes": 1.0
+      },
+      "pure_t4_b1024": {
+        "ms_per_frame": 0.5310542501320015,
+        "fps": 1883.046788066257,
+        "avg_ge": 4.0,
+        "avg_passes": 4.0,
+        "early_exit_avg_ge": 1.107421875
+      },
+      "sf2_full_b1024": {
+        "ms_per_frame": 2.042739207354316,
+        "fps": 489.5387509084749,
+        "avg_passes_l1": 6.72412109375,
+        "avg_passes_l2": 12.64453125,
+        "early_exit_avg_passes_l1": 3.83154296875,
+        "early_exit_avg_passes_l2": 9.751953125,
+        "trig1_rate": 0.021484375,
+        "trig2_rate": 0.015625
+      },
+      "sf2_full_b1": {
+        "ms_per_frame": 85.83043127146084,
+        "fps": 11.650879358129316
+      },
+      "mr_abp40_osd1_th1": {
+        "ms_per_frame": 3.562287107342854,
+        "fps": 280.7185299407015,
+        "avg_ge": 40.0
+      },
+      "osd2_th1": {
+        "ms_per_frame": 0.11829053255496547,
+        "fps": 8453.76192329961,
+        "avg_ge": 1.0
+      },
+      "osd3_th1": {
+        "ms_per_frame": 0.5735231607104652,
+        "fps": 1743.608747659339,
+        "avg_ge": 1.0
+      },
+      "osd4_mld_th1": {
+        "ms_per_frame": 2.5443463237024844,
+        "fps": 393.02825668198307,
+        "avg_ge": 1.0
+      },
+      "mr_abp40_osd1_th8": {
+        "ms_per_frame": 0.45872447299188934,
+        "fps": 2179.9578153696652,
+        "avg_ge": 40.0
+      },
+      "osd2_th8": {
+        "ms_per_frame": 0.015231642464641482,
+        "fps": 65652.80154923449,
+        "avg_ge": 1.0
+      },
+      "osd3_th8": {
+        "ms_per_frame": 0.08114876982290298,
+        "fps": 12323.045711997542,
+        "avg_ge": 1.0
+      },
+      "osd4_mld_th8": {
+        "ms_per_frame": 0.3257503703935072,
+        "fps": 3069.8353429099643,
+        "avg_ge": 1.0
+      }
+    },
+    "eBCH(128,64)@3.00dB": {
+      "static_b1024": {
+        "ms_per_frame": 0.128717169900483,
+        "fps": 7768.971309524167,
+        "avg_ge": 0.0,
+        "avg_passes": 1.0
+      },
+      "pure_t4_b1024": {
+        "ms_per_frame": 0.48083256479003467,
+        "fps": 2079.726027784059,
+        "avg_ge": 4.0,
+        "avg_passes": 4.0,
+        "early_exit_avg_ge": 1.08349609375
+      },
+      "sf2_full_b1024": {
+        "ms_per_frame": 1.7806837586249458,
+        "fps": 561.5820300243574,
+        "avg_passes_l1": 6.2119140625,
+        "avg_passes_l2": 11.00927734375,
+        "early_exit_avg_passes_l1": 3.29541015625,
+        "early_exit_avg_passes_l2": 8.0927734375,
+        "trig1_rate": 0.017578125,
+        "trig2_rate": 0.0126953125
+      },
+      "sf2_full_b1": {
+        "ms_per_frame": 87.54413800488692,
+        "fps": 11.422809371247423
+      },
+      "mr_abp40_osd1_th1": {
+        "ms_per_frame": 3.0288749148894567,
+        "fps": 330.1555950970978,
+        "avg_ge": 40.0
+      },
+      "osd2_th1": {
+        "ms_per_frame": 0.1064708449121099,
+        "fps": 9392.24255077045,
+        "avg_ge": 1.0
+      },
+      "osd3_th1": {
+        "ms_per_frame": 0.47604537394363433,
+        "fps": 2100.640095955231,
+        "avg_ge": 1.0
+      },
+      "osd4_mld_th1": {
+        "ms_per_frame": 2.315121062565595,
+        "fps": 431.9428543800684,
+        "avg_ge": 1.0
+      },
+      "mr_abp40_osd1_th8": {
+        "ms_per_frame": 0.39693440703558736,
+        "fps": 2519.30793167634,
+        "avg_ge": 40.0
+      },
+      "osd2_th8": {
+        "ms_per_frame": 0.01378926754114218,
+        "fps": 72520.16809568471,
+        "avg_ge": 1.0
+      },
+      "osd3_th8": {
+        "ms_per_frame": 0.06041827145963907,
+        "fps": 16551.284501212936,
+        "avg_ge": 1.0
+      },
+      "osd4_mld_th8": {
+        "ms_per_frame": 0.3359461552463472,
+        "fps": 2976.6674938330707,
+        "avg_ge": 1.0
+      }
+    },
+    "BCH(255,131)@3.50dB": {
+      "static_b1024": {
+        "ms_per_frame": 0.3836004780168878,
+        "fps": 2606.878920406287,
+        "avg_ge": 0.0,
+        "avg_passes": 1.0
+      },
+      "pure_t4_b1024": {
+        "ms_per_frame": 1.5592320942232618,
+        "fps": 641.3413395637898,
+        "avg_ge": 4.0,
+        "avg_passes": 4.0,
+        "early_exit_avg_ge": 1.07421875
+      },
+      "sf2_full_b1024": {
+        "ms_per_frame": 2.969701698020799,
+        "fps": 336.73415773256437,
+        "avg_passes_l1": 5.369140625,
+        "avg_passes_l2": 6.658203125,
+        "early_exit_avg_passes_l1": 2.443359375,
+        "early_exit_avg_passes_l2": 3.732421875,
+        "trig1_rate": 0.01171875,
+        "trig2_rate": 0.0107421875
+      },
+      "sf2_full_b1": {
+        "ms_per_frame": 88.74427439877763,
+        "fps": 11.268332596945251
+      },
+      "mr_abp40_osd1_th1": {
+        "ms_per_frame": 12.157240591477603,
+        "fps": 82.25550793993615,
+        "avg_ge": 40.0
+      },
+      "osd2_th1": {
+        "ms_per_frame": 0.8179108772310428,
+        "fps": 1222.6270952471032,
+        "avg_ge": 1.0
+      },
+      "mr_abp40_osd1_th8": {
+        "ms_per_frame": 1.5812539058970287,
+        "fps": 632.4095050583988,
+        "avg_ge": 40.0
+      },
+      "osd2_th8": {
+        "ms_per_frame": 0.1071231126843486,
+        "fps": 9335.053612068039,
+        "avg_ge": 1.0
+      }
+    }
+  },
+  "adapted_bch255_sf2": {
+    "ppv_bounds": {
+      "n": 255,
+      "k": 131,
+      "rate": 0.5137254901960784,
+      "snr_at_fer_1e-2_mc": 1.4270198101711307,
+      "snr_at_fer_1e-3_mc": 1.8371052445799705,
+      "snr_at_fer_1e-4_mc": 2.1580947301854785,
+      "snr_at_fer_1e-3_na": 1.9582268072258298,
+      "snr_at_fer_1e-4_na": 2.301105449628514,
+      "snr_at_fer_1e-3_rcus": 2.1743720738233874,
+      "snr_at_fer_1e-4_rcus": 2.5149483198424236,
+      "curve": [
+        {
+          "ebn0_db": 2.75,
+          "ppv_mc_fer": 3.624580080934957e-07,
+          "ppv_na_fer": 2.1813192275859026e-06,
+          "ppv_rcus_fer": 1.5609848707074626e-05
+        },
+        {
+          "ebn0_db": 3.0,
+          "ppv_mc_fer": 1.8177152652578283e-08,
+          "ppv_na_fer": 1.6139233059680483e-07,
+          "ppv_rcus_fer": 1.6757877945009267e-06
+        },
+        {
+          "ebn0_db": 3.25,
+          "ppv_mc_fer": 6.000555501186565e-10,
+          "ppv_na_fer": 8.00978542391027e-09,
+          "ppv_rcus_fer": 1.364156167895292e-07
+        },
+        {
+          "ebn0_db": 3.5,
+          "ppv_mc_fer": 1.2563245149183892e-11,
+          "ppv_na_fer": 2.5136920945804856e-10,
+          "ppv_rcus_fer": 8.348164313871421e-09
+        },
+        {
+          "ebn0_db": 3.75,
+          "ppv_mc_fer": 1.6044290715495097e-13,
+          "ppv_na_fer": 4.647364984979144e-12,
+          "ppv_rcus_fer": 3.837890097204857e-10
+        }
+      ]
+    },
+    "snr_summary": {
+      "base_pure_fer": {
+        "snr_1e-2": 3.602305367289464,
+        "snr_1e-3": null
+      },
+      "sf1_pure_fer": {
+        "snr_1e-2": 2.8803694883720685,
+        "snr_1e-3": 3.6308466059137428
+      },
+      "sf1_osd1_fer": {
+        "snr_1e-2": 2.8062385817266824,
+        "snr_1e-3": 3.568849435517137
+      },
+      "sf2_pure_fer": {
+        "snr_1e-2": 2.842280331576953,
+        "snr_1e-3": 3.6308466059137428
+      },
+      "sf2_osd1_fer": {
+        "snr_1e-2": 2.756495216529233,
+        "snr_1e-3": 3.568849435517137
+      },
+      "multirnd_abp40_osd1_fer": {
+        "snr_1e-2": 3.314204646174664,
+        "snr_1e-3": null
+      },
+      "osd2_fer": {
+        "snr_1e-2": 3.418027865316393,
+        "snr_1e-3": null
+      }
+    },
+    "curve": [
+      {
+        "ebn0_db": 2.75,
+        "frames": 2048,
+        "base_pure_fer": 0.08154296875,
+        "sf1_pure_fer": 0.01513671875,
+        "sf1_osd1_fer": 0.0126953125,
+        "sf2_pure_fer": 0.013671875,
+        "sf2_osd1_fer": 0.01025390625,
+        "multirnd_abp40_osd1_fer": 0.052734375,
+        "osd2_fer": 0.0517578125,
+        "avg_passes_l1": 13.630859375,
+        "avg_passes_l2": 16.091796875,
+        "trig1_rate": 0.083984375,
+        "trig2_rate": 0.0205078125
+      },
+      {
+        "ebn0_db": 3.0,
+        "frames": 4096,
+        "base_pure_fer": 0.0439453125,
+        "sf1_pure_fer": 0.0068359375,
+        "sf1_osd1_fer": 0.00439453125,
+        "sf2_pure_fer": 0.005859375,
+        "sf2_osd1_fer": 0.00390625,
+        "multirnd_abp40_osd1_fer": 0.02587890625,
+        "osd2_fer": 0.024169921875,
+        "avg_passes_l1": 9.26220703125,
+        "avg_passes_l2": 11.22509765625,
+        "trig1_rate": 0.0498046875,
+        "trig2_rate": 0.016357421875
+      },
+      {
+        "ebn0_db": 3.25,
+        "frames": 4096,
+        "base_pure_fer": 0.02294921875,
+        "sf1_pure_fer": 0.003662109375,
+        "sf1_osd1_fer": 0.002685546875,
+        "sf2_pure_fer": 0.003662109375,
+        "sf2_osd1_fer": 0.002685546875,
+        "multirnd_abp40_osd1_fer": 0.01220703125,
+        "osd2_fer": 0.0146484375,
+        "avg_passes_l1": 6.800537109375,
+        "avg_passes_l2": 8.616943359375,
+        "trig1_rate": 0.03076171875,
+        "trig2_rate": 0.01513671875
+      },
+      {
+        "ebn0_db": 3.5,
+        "frames": 4096,
+        "base_pure_fer": 0.015380859375,
+        "sf1_pure_fer": 0.002197265625,
+        "sf1_osd1_fer": 0.001708984375,
+        "sf2_pure_fer": 0.002197265625,
+        "sf2_osd1_fer": 0.001708984375,
+        "multirnd_abp40_osd1_fer": 0.005615234375,
+        "osd2_fer": 0.00830078125,
+        "avg_passes_l1": 6.372802734375,
+        "avg_passes_l2": 8.599365234375,
+        "trig1_rate": 0.0283203125,
+        "trig2_rate": 0.0185546875
+      },
+      {
+        "ebn0_db": 3.75,
+        "frames": 4096,
+        "base_pure_fer": 0.00537109375,
+        "sf1_pure_fer": 0.00048828125,
+        "sf1_osd1_fer": 0.000244140625,
+        "sf2_pure_fer": 0.00048828125,
+        "sf2_osd1_fer": 0.000244140625,
+        "multirnd_abp40_osd1_fer": 0.00146484375,
+        "osd2_fer": 0.00244140625,
+        "avg_passes_l1": 4.78662109375,
+        "avg_passes_l2": 6.33935546875,
+        "trig1_rate": 0.0166015625,
+        "trig2_rate": 0.012939453125
+      }
+    ]
+  },
+  "foundation_stage_a_exit": {
+    "LDPC_N49_K24": {
+      "n": 49,
+      "k": 21,
+      "rows": [
+        {
+          "ebn0_db": 4.0,
+          "static_fer": 0.09130859375,
+          "syn0_exit_rate": 0.90869140625,
+          "z_gate_exit_rate": 0.9072265625,
+          "fa_rate_syn0": 0.0,
+          "fa_rate_z_gate": 0.0
+        },
+        {
+          "ebn0_db": 5.0,
+          "static_fer": 0.01123046875,
+          "syn0_exit_rate": 0.98876953125,
+          "z_gate_exit_rate": 0.97216796875,
+          "fa_rate_syn0": 0.0,
+          "fa_rate_z_gate": 0.0
+        }
+      ]
+    },
+    "LDPC_N121_K60": {
+      "n": 121,
+      "k": 55,
+      "rows": [
+        {
+          "ebn0_db": 4.0,
+          "static_fer": 0.17919921875,
+          "syn0_exit_rate": 0.82080078125,
+          "z_gate_exit_rate": 0.82080078125,
+          "fa_rate_syn0": 0.0,
+          "fa_rate_z_gate": 0.0
+        },
+        {
+          "ebn0_db": 5.0,
+          "static_fer": 0.01416015625,
+          "syn0_exit_rate": 0.98583984375,
+          "z_gate_exit_rate": 0.97314453125,
+          "fa_rate_syn0": 0.0,
+          "fa_rate_z_gate": 0.0
+        }
+      ]
+    },
+    "POLAR_N64_K32": {
+      "n": 64,
+      "k": 32,
+      "rows": [
+        {
+          "ebn0_db": 4.0,
+          "static_fer": 0.08984375,
+          "syn0_exit_rate": 0.9111328125,
+          "z_gate_exit_rate": 0.9033203125,
+          "fa_rate_syn0": 0.0009765625,
+          "fa_rate_z_gate": 0.0009765625
+        },
+        {
+          "ebn0_db": 5.0,
+          "static_fer": 0.0185546875,
+          "syn0_exit_rate": 0.98193359375,
+          "z_gate_exit_rate": 0.962890625,
+          "fa_rate_syn0": 0.00048828125,
+          "fa_rate_z_gate": 0.0
+        }
+      ]
+    },
+    "POLAR_N128_K64": {
+      "n": 128,
+      "k": 64,
+      "rows": [
+        {
+          "ebn0_db": 4.0,
+          "static_fer": 0.22900390625,
+          "syn0_exit_rate": 0.77099609375,
+          "z_gate_exit_rate": 0.76904296875,
+          "fa_rate_syn0": 0.0,
+          "fa_rate_z_gate": 0.0
+        },
+        {
+          "ebn0_db": 5.0,
+          "static_fer": 0.0517578125,
+          "syn0_exit_rate": 0.9482421875,
+          "z_gate_exit_rate": 0.9365234375,
+          "fa_rate_syn0": 0.0,
+          "fa_rate_z_gate": 0.0
+        }
+      ]
+    },
+    "BCH_N63_K36": {
+      "n": 63,
+      "k": 36,
+      "rows": [
+        {
+          "ebn0_db": 4.0,
+          "static_fer": 0.169921875,
+          "syn0_exit_rate": 0.830078125,
+          "z_gate_exit_rate": 0.8271484375,
+          "fa_rate_syn0": 0.0,
+          "fa_rate_z_gate": 0.0
+        },
+        {
+          "ebn0_db": 5.0,
+          "static_fer": 0.04833984375,
+          "syn0_exit_rate": 0.95166015625,
+          "z_gate_exit_rate": 0.93798828125,
+          "fa_rate_syn0": 0.0,
+          "fa_rate_z_gate": 0.0
+        }
+      ]
+    },
+    "BCH_N63_K45": {
+      "n": 63,
+      "k": 45,
+      "rows": [
+        {
+          "ebn0_db": 4.0,
+          "static_fer": 0.0927734375,
+          "syn0_exit_rate": 0.908203125,
+          "z_gate_exit_rate": 0.9052734375,
+          "fa_rate_syn0": 0.0009765625,
+          "fa_rate_z_gate": 0.00048828125
+        },
+        {
+          "ebn0_db": 5.0,
+          "static_fer": 0.01806640625,
+          "syn0_exit_rate": 0.98193359375,
+          "z_gate_exit_rate": 0.95361328125,
+          "fa_rate_syn0": 0.0,
+          "fa_rate_z_gate": 0.0
+        }
+      ]
+    },
+    "eBCH(128,64)": {
+      "n": 128,
+      "k": 64,
+      "rows": [
+        {
+          "ebn0_db": 4.0,
+          "static_fer": 0.6396484375,
+          "syn0_exit_rate": 0.3603515625,
+          "z_gate_exit_rate": 0.35986328125,
+          "fa_rate_syn0": 0.0,
+          "fa_rate_z_gate": 0.0
+        },
+        {
+          "ebn0_db": 5.0,
+          "static_fer": 0.30615234375,
+          "syn0_exit_rate": 0.69384765625,
+          "z_gate_exit_rate": 0.68896484375,
+          "fa_rate_syn0": 0.0,
+          "fa_rate_z_gate": 0.0
+        }
+      ]
+    }
+  }
+}

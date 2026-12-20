@@ -1,0 +1,165 @@
+{
+  "checkpoints": {
+    "anchored_T3": {
+      "checkpoint": "checkpoints/abp_ecct_eBCH_128_64_T3_r8.pt",
+      "top_keys": [
+        "plugin_state",
+        "backbone_config",
+        "plugin_config",
+        "best_val_fer",
+        "alphas",
+        "step"
+      ],
+      "n_plugin_params": 1350132,
+      "raw_raw_alphas": [
+        0.45001712441444397,
+        0.06947920471429825,
+        -0.21158303320407867
+      ],
+      "softplus_raw_alphas": [
+        0.9432593584060669,
+        0.7284900546073914,
+        0.592941164970398
+      ]
+    },
+    "damped_hm50_T4": {
+      "checkpoint": "checkpoints/abp_ecct_eBCH_128_64_T4_r8_damped_hm50.pt",
+      "top_keys": [
+        "plugin_state",
+        "backbone_config",
+        "plugin_config",
+        "best_val_fer",
+        "alphas",
+        "step"
+      ],
+      "n_plugin_params": 1350137,
+      "raw_raw_alphas": [
+        0.3422609567642212,
+        0.026767002418637276,
+        -0.20211507380008698,
+        -0.3227141499519348
+      ],
+      "softplus_raw_alphas": [
+        0.8788495063781738,
+        0.7066202163696289,
+        0.5971872806549072,
+        0.5447520613670349
+      ],
+      "raw_raw_gammas": [
+        0.0,
+        0.026948856189846992,
+        0.11773695051670074,
+        -0.038600895553827286
+      ],
+      "sigmoid_raw_gammas": [
+        0.5,
+        0.5067368149757385,
+        0.5294002890586853,
+        0.4903509318828583
+      ]
+    },
+    "foundation_T3": {
+      "checkpoint": "checkpoints/abp_ecct_foundation_T3_r8.pt",
+      "top_keys": [
+        "plugin_state",
+        "backbone_config",
+        "plugin_config"
+      ],
+      "n_plugin_params": 1350135,
+      "raw_raw_alphas": [
+        0.3132398724555969,
+        0.09381861984729767,
+        -0.024934645742177963
+      ],
+      "softplus_raw_alphas": [
+        0.8619822263717651,
+        0.7411563396453857,
+        0.6807575821876526
+      ],
+      "raw_raw_gammas": [
+        0.0,
+        0.3496577739715576,
+        0.06816926598548889
+      ],
+      "sigmoid_raw_gammas": [
+        0.5,
+        0.5865345597267151,
+        0.517035722732544
+      ]
+    },
+    "foundation_BCH255_ft": {
+      "checkpoint": "checkpoints/abp_ecct_foundation_BCH255_ft.pt",
+      "top_keys": [
+        "plugin_state",
+        "backbone_config",
+        "plugin_config"
+      ],
+      "n_plugin_params": 1350135,
+      "raw_raw_alphas": [
+        0.302634596824646,
+        0.0827198326587677,
+        -0.07669663429260254
+      ],
+      "softplus_raw_alphas": [
+        0.8558695316314697,
+        0.73536217212677,
+        0.6555339694023132
+      ],
+      "raw_raw_gammas": [
+        0.0,
+        0.33833807706832886,
+        0.006795719265937805
+      ],
+      "sigmoid_raw_gammas": [
+        0.5,
+        0.5837867259979248,
+        0.5016989707946777
+      ]
+    },
+    "efficientmpt_T3": {
+      "checkpoint": "checkpoints/abp_ecct_efficientmpt_eBCH_128_64.pt",
+      "top_keys": [
+        "plugin_state",
+        "n_base",
+        "n_plugin"
+      ],
+      "n_plugin_params": 1238775,
+      "raw_raw_alphas": [
+        0.6310040354728699,
+        0.10695604979991913,
+        -0.10560265928506851
+      ],
+      "softplus_raw_alphas": [
+        1.0576155185699463,
+        0.7480545043945312,
+        0.6417391896247864
+      ],
+      "raw_raw_gammas": [
+        0.0,
+        0.25380316376686096,
+        -0.03789246827363968
+      ],
+      "sigmoid_raw_gammas": [
+        0.5,
+        0.5631123185157776,
+        0.49052801728248596
+      ]
+    }
+  },
+  "sparse_edge_attention_parity_unit_test": {
+    "seed": 42,
+    "B": 4,
+    "h": 4,
+    "L_q": 24,
+    "L_k": 36,
+    "d_k": 16,
+    "E": 232,
+    "includes_degree0_node": true,
+    "dtype": "float32",
+    "max_abs_forward_diff": 4.76837158203125e-07,
+    "max_abs_grad_q_diff": 6.407499313354492e-07,
+    "max_abs_grad_k_diff": 5.960464477539062e-07,
+    "max_abs_grad_v_diff": 5.960464477539062e-07,
+    "max_abs_backward_diff": 6.407499313354492e-07
+  }
+}

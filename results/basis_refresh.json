@@ -1,0 +1,235 @@
+{
+  "setup": {
+    "code": "PAC(128,64)",
+    "n": 128,
+    "k": 64,
+    "d_min": 16,
+    "parity_check": "src.bch_codes.get_code('PAC(128,64)').H_sys",
+    "channel": "all-zero codeword, BPSK BI-AWGN, float32 observations",
+    "ebn0_db": 2.7,
+    "sigma": 0.732824533138904,
+    "rng": "NumPy default_rng (PCG64)",
+    "seeds": [
+      677310,
+      677311
+    ],
+    "frames_per_seed": 8192,
+    "chunk_size": 256,
+    "neural_precision": "CUDA BF16 autocast",
+    "ge_and_osd_threads": 8,
+    "error_domain": "all 128 codeword bits and frames with any bit error",
+    "plugin_selection": "first minimum channel discrepancy among valid step hard decisions, or the last step hard decision if none is valid",
+    "plugin_t1": "first step of the refreshed trajectory",
+    "plugin_t4_reuse_first_basis": "one channel MRB GE, then reuse H_MRB and recompute the syndrome from each step's current hard decisions",
+    "plugin_t4_refreshed": "four MRB GEs, each ordered by the incoming reliability",
+    "plugin_fanout": false,
+    "plugin_osd_assistance": false,
+    "classical_osd": "osd_batch, orders 0/1/2, channel reliability only",
+    "static_backbone_channel_mrb_t1": "original static-trained backbone, no adapters, single channel MRB pass with hard-sign correction"
+  },
+  "provenance": {
+    "backbone_checkpoint": "checkpoints/fcrossmpt_eBCH_128_64_sys.pt",
+    "backbone_config": {
+      "code": "eBCH(128,64)",
+      "h_type": "sys",
+      "N_dec": 6,
+      "d_model": 128,
+      "h": 8,
+      "steps": 20000,
+      "batch_size": 256,
+      "lr": 0.0005,
+      "snr_min": 2.0,
+      "snr_max": 6.0,
+      "seed": 42
+    },
+    "backbone_checkpoint_step": 16000,
+    "plugin_checkpoint": "checkpoints/abp_ecct_eBCH_128_64_T4_r8_damped_hm50.pt",
+    "plugin_config": {
+      "max_steps": 4,
+      "T_train": 4,
+      "update_mode": "damped_ema",
+      "hard_mine_frac": 0.5,
+      "lora_r": 8,
+      "lora_alpha": 16.0,
+      "lora_ffn": false,
+      "degree_film": true,
+      "film_hidden": 4,
+      "init_alpha": 0.8,
+      "n_base_params": 1260545,
+      "n_plugin_params": 89592,
+      "plugin_pct": 7.107401957089989
+    },
+    "plugin_checkpoint_step": 4375,
+    "reference": "results/track1_PAC_128_64_zeroshot_sf2.json",
+    "gpu_name": "NVIDIA GeForce RTX 4090",
+    "torch_version": "2.9.1+cu128",
+    "cuda_version": "12.8",
+    "numpy_version": "2.3.3"
+  },
+  "aggregate": {
+    "frames": 16384,
+    "decoders": {
+      "plugin_t1": {
+        "bit_errors": 13003,
+        "frame_errors": 1091,
+        "ber": 0.006200313568115234,
+        "fer": 0.06658935546875
+      },
+      "plugin_t4_refreshed": {
+        "bit_errors": 3166,
+        "frame_errors": 212,
+        "ber": 0.0015096664428710938,
+        "fer": 0.012939453125
+      },
+      "plugin_t4_reuse_first_basis": {
+        "bit_errors": 9430,
+        "frame_errors": 663,
+        "ber": 0.004496574401855469,
+        "fer": 0.04046630859375
+      },
+      "static_backbone_channel_mrb_t1": {
+        "bit_errors": 92368,
+        "frame_errors": 3971,
+        "ber": 0.04404449462890625,
+        "fer": 0.24237060546875
+      },
+      "osd_0": {
+        "bit_errors": 187550,
+        "frame_errors": 5688,
+        "ber": 0.0894308090209961,
+        "fer": 0.34716796875
+      },
+      "osd_1": {
+        "bit_errors": 31480,
+        "frame_errors": 1133,
+        "ber": 0.015010833740234375,
+        "fer": 0.06915283203125
+      },
+      "osd_2": {
+        "bit_errors": 4374,
+        "frame_errors": 164,
+        "ber": 0.0020856857299804688,
+        "fer": 0.010009765625
+      }
+    },
+    "paired_t4_frame_errors": {
+      "both_correct": 15703,
+      "both_wrong": 194,
+      "refreshed_wrong_reuse_correct": 18,
+      "refreshed_correct_reuse_wrong": 469,
+      "mcnemar_exact_two_sided_p": 1.4041595970826867e-114
+    }
+  },
+  "per_seed": [
+    {
+      "seed": 677310,
+      "frames": 8192,
+      "decoders": {
+        "plugin_t1": {
+          "bit_errors": 6306,
+          "frame_errors": 540,
+          "ber": 0.0060138702392578125,
+          "fer": 0.06591796875
+        },
+        "plugin_t4_refreshed": {
+          "bit_errors": 1654,
+          "frame_errors": 111,
+          "ber": 0.0015773773193359375,
+          "fer": 0.0135498046875
+        },
+        "plugin_t4_reuse_first_basis": {
+          "bit_errors": 4703,
+          "frame_errors": 332,
+          "ber": 0.004485130310058594,
+          "fer": 0.04052734375
+        },
+        "static_backbone_channel_mrb_t1": {
+          "bit_errors": 45980,
+          "frame_errors": 2005,
+          "ber": 0.043849945068359375,
+          "fer": 0.2447509765625
+        },
+        "osd_0": {
+          "bit_errors": 95080,
+          "frame_errors": 2877,
+          "ber": 0.09067535400390625,
+          "fer": 0.3511962890625
+        },
+        "osd_1": {
+          "bit_errors": 15434,
+          "frame_errors": 556,
+          "ber": 0.014719009399414062,
+          "fer": 0.06787109375
+        },
+        "osd_2": {
+          "bit_errors": 2238,
+          "frame_errors": 86,
+          "ber": 0.0021343231201171875,
+          "fer": 0.010498046875
+        }
+      },
+      "paired_t4_frame_errors": {
+        "both_correct": 7853,
+        "both_wrong": 104,
+        "refreshed_wrong_reuse_correct": 7,
+        "refreshed_correct_reuse_wrong": 228,
+        "mcnemar_exact_two_sided_p": 2.6808544131477726e-58
+      }
+    },
+    {
+      "seed": 677311,
+      "frames": 8192,
+      "decoders": {
+        "plugin_t1": {
+          "bit_errors": 6697,
+          "frame_errors": 551,
+          "ber": 0.006386756896972656,
+          "fer": 0.0672607421875
+        },
+        "plugin_t4_refreshed": {
+          "bit_errors": 1512,
+          "frame_errors": 101,
+          "ber": 0.00144195556640625,
+          "fer": 0.0123291015625
+        },
+        "plugin_t4_reuse_first_basis": {
+          "bit_errors": 4727,
+          "frame_errors": 331,
+          "ber": 0.004508018493652344,
+          "fer": 0.0404052734375
+        },
+        "static_backbone_channel_mrb_t1": {
+          "bit_errors": 46388,
+          "frame_errors": 1966,
+          "ber": 0.044239044189453125,
+          "fer": 0.239990234375
+        },
+        "osd_0": {
+          "bit_errors": 92470,
+          "frame_errors": 2811,
+          "ber": 0.08818626403808594,
+          "fer": 0.3431396484375
+        },
+        "osd_1": {
+          "bit_errors": 16046,
+          "frame_errors": 577,
+          "ber": 0.015302658081054688,
+          "fer": 0.0704345703125
+        },
+        "osd_2": {
+          "bit_errors": 2136,
+          "frame_errors": 78,
+          "ber": 0.00203704833984375,
+          "fer": 0.009521484375
+        }
+      },
+      "paired_t4_frame_errors": {
+        "both_correct": 7850,
+        "both_wrong": 90,
+        "refreshed_wrong_reuse_correct": 11,
+        "refreshed_correct_reuse_wrong": 241,
+        "mcnemar_exact_two_sided_p": 1.512520828493926e-57
+      }
+    }
+  ]
+}

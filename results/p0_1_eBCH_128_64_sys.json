@@ -1,0 +1,108 @@
+{
+  "code": "eBCH(128,64)",
+  "h_type": "sys",
+  "ckpt_path": "checkpoints/fcrossmpt_eBCH_128_64_sys.pt",
+  "n_params": 1260545,
+  "train_sec": 1219.8533205986023,
+  "best_val_fer": 0.755859375,
+  "history": [
+    {
+      "step": 4000,
+      "val_ebn0": 3.5,
+      "val_fer": 0.83154296875,
+      "val_ber": 0.058467864990234375
+    },
+    {
+      "step": 8000,
+      "val_ebn0": 3.5,
+      "val_fer": 0.80810546875,
+      "val_ber": 0.05731201171875
+    },
+    {
+      "step": 12000,
+      "val_ebn0": 3.5,
+      "val_fer": 0.779296875,
+      "val_ber": 0.05596923828125
+    },
+    {
+      "step": 16000,
+      "val_ebn0": 3.5,
+      "val_fer": 0.755859375,
+      "val_ber": 0.05469512939453125
+    },
+    {
+      "step": 20000,
+      "val_ebn0": 3.5,
+      "val_fer": 0.7568359375,
+      "val_ber": 0.054409027099609375
+    }
+  ],
+  "dense_mask_zeroshot_stress": {
+    "frames_per_snr": 4096,
+    "curve": [
+      {
+        "ebn0_db": 2.5,
+        "frames": 4096,
+        "static_fer": 0.939453125,
+        "static_ber": 0.088134765625,
+        "zeroshot_mrb_fer": 0.301025390625,
+        "zeroshot_mrb_ber": 0.0579833984375
+      },
+      {
+        "ebn0_db": 3.0,
+        "frames": 4096,
+        "static_fer": 0.859619140625,
+        "static_ber": 0.07038116455078125,
+        "zeroshot_mrb_fer": 0.17333984375,
+        "zeroshot_mrb_ber": 0.028760910034179688
+      },
+      {
+        "ebn0_db": 3.5,
+        "frames": 4096,
+        "static_fer": 0.765625,
+        "static_ber": 0.05542945861816406,
+        "zeroshot_mrb_fer": 0.09814453125,
+        "zeroshot_mrb_ber": 0.015558242797851562
+      },
+      {
+        "ebn0_db": 4.0,
+        "frames": 4096,
+        "static_fer": 0.61328125,
+        "static_ber": 0.03851890563964844,
+        "zeroshot_mrb_fer": 0.060302734375,
+        "zeroshot_mrb_ber": 0.008890151977539062
+      },
+      {
+        "ebn0_db": 4.5,
+        "frames": 4096,
+        "static_fer": 0.45263671875,
+        "static_ber": 0.025272369384765625,
+        "zeroshot_mrb_fer": 0.027587890625,
+        "zeroshot_mrb_ber": 0.003650665283203125
+      },
+      {
+        "ebn0_db": 5.0,
+        "frames": 4096,
+        "static_fer": 0.291259765625,
+        "static_ber": 0.0143890380859375,
+        "zeroshot_mrb_fer": 0.0146484375,
+        "zeroshot_mrb_ber": 0.001735687255859375
+      }
+    ]
+  },
+  "args": {
+    "code": "eBCH(128,64)",
+    "h_type": "sys",
+    "N_dec": 6,
+    "d_model": 128,
+    "h": 8,
+    "steps": 20000,
+    "batch_size": 256,
+    "lr": 0.0005,
+    "snr_min": 2.0,
+    "snr_max": 6.0,
+    "seed": 42,
+    "no_bf16": false,
+    "tag": ""
+  }
+}

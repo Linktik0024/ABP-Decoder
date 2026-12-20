@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.so
+*.o
+*.log
+.locks/
+third_party/
+paper/
+revisions/*.zip
+revisions/*.html
+revisions/*.png
+.idea/
+.vscode/

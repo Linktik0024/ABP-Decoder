@@ -1,0 +1,147 @@
+source,code,training,ebn0_db,decoder,frames,frame_errors_from_fer,fer
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.0,MR-ABP + OSD-1,4096,244,0.0595703125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.25,MR-ABP + OSD-1,4096,148,0.0361328125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.5,MR-ABP + OSD-1,8192,177,0.0216064453125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.75,MR-ABP + OSD-1,16384,173,0.01055908203125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.0,MR-ABP + OSD-1,16384,100,0.006103515625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.25,MR-ABP + OSD-1,16384,61,0.00372314453125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.0,OSD-2,4096,189,0.046142578125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.25,OSD-2,4096,121,0.029541015625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.5,OSD-2,8192,148,0.01806640625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.75,OSD-2,16384,124,0.007568359375
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.0,OSD-2,16384,73,0.00445556640625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.25,OSD-2,16384,41,0.00250244140625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.0,OSD-3,4096,51,0.012451171875
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.25,OSD-3,4096,28,0.0068359375
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.5,OSD-3,8192,22,0.002685546875
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.75,OSD-3,16384,14,0.0008544921875
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.0,OSD-3,16384,8,0.00048828125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.25,OSD-3,16384,4,0.000244140625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.0,OSD-4,4096,30,0.00732421875
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.25,OSD-4,4096,11,0.002685546875
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.5,OSD-4,8192,9,0.0010986328125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.75,OSD-4,16384,6,0.0003662109375
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.0,OSD-4,16384,2,0.0001220703125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.25,OSD-4,16384,0,0.0
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.0,Pure base,4096,297,0.072509765625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.25,Pure base,4096,160,0.0390625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.5,Pure base,8192,197,0.0240478515625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.75,Pure base,16384,198,0.0120849609375
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.0,Pure base,16384,105,0.00640869140625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.25,Pure base,16384,61,0.00372314453125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.0,Pure SF1,4096,97,0.023681640625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.25,Pure SF1,4096,33,0.008056640625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.5,Pure SF1,8192,37,0.0045166015625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.75,Pure SF1,16384,23,0.00140380859375
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.0,Pure SF1,16384,7,0.00042724609375
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.25,Pure SF1,16384,7,0.00042724609375
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.0,Pure SF2,4096,73,0.017822265625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.25,Pure SF2,4096,26,0.00634765625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.5,Pure SF2,8192,27,0.0032958984375
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.75,Pure SF2,16384,19,0.00115966796875
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.0,Pure SF2,16384,4,0.000244140625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.25,Pure SF2,16384,4,0.000244140625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.0,SF1 + Branch-OSD-1,4096,52,0.0126953125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.25,SF1 + Branch-OSD-1,4096,17,0.004150390625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.5,SF1 + Branch-OSD-1,8192,26,0.003173828125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.75,SF1 + Branch-OSD-1,16384,13,0.00079345703125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.0,SF1 + Branch-OSD-1,16384,4,0.000244140625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.25,SF1 + Branch-OSD-1,16384,3,0.00018310546875
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.0,SF2 + Branch-OSD-1,4096,42,0.01025390625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.25,SF2 + Branch-OSD-1,4096,14,0.00341796875
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.5,SF2 + Branch-OSD-1,8192,18,0.002197265625
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,2.75,SF2 + Branch-OSD-1,16384,12,0.000732421875
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.0,SF2 + Branch-OSD-1,16384,2,0.0001220703125
+track1_eBCH_128_64_sf2.json,"eBCH(128,64)",In distribution,3.25,SF2 + Branch-OSD-1,16384,2,0.0001220703125
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.0,MR-ABP + OSD-1,2048,123,0.06005859375
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.5,MR-ABP + OSD-1,7168,145,0.020228794642857144
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.0,MR-ABP + OSD-1,8192,58,0.007080078125
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.5,MR-ABP + OSD-1,8192,5,0.0006103515625
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.0,OSD-2,2048,97,0.04736328125
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.5,OSD-2,7168,121,0.016880580357142856
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.0,OSD-2,8192,38,0.004638671875
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.5,OSD-2,8192,12,0.00146484375
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.0,OSD-3,2048,27,0.01318359375
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.5,OSD-3,7168,20,0.0027901785714285715
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.0,OSD-3,8192,2,0.000244140625
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.5,OSD-3,8192,0,0.0
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.0,OSD-4,2048,17,0.00830078125
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.5,OSD-4,7168,7,0.0009765625
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.0,OSD-4,8192,0,0.0
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.5,OSD-4,8192,0,0.0
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.0,Pure base,2048,146,0.0712890625
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.5,Pure base,7168,181,0.025251116071428572
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.0,Pure base,8192,58,0.007080078125
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.5,Pure base,8192,12,0.00146484375
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.0,Pure SF1,2048,50,0.0244140625
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.5,Pure SF1,7168,32,0.004464285714285714
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.0,Pure SF1,8192,7,0.0008544921875
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.5,Pure SF1,8192,0,0.0
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.0,Pure SF2,2048,44,0.021484375
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.5,Pure SF2,7168,25,0.0034877232142857145
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.0,Pure SF2,8192,6,0.000732421875
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.5,Pure SF2,8192,0,0.0
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.0,SF1 + Branch-OSD-1,2048,33,0.01611328125
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.5,SF1 + Branch-OSD-1,7168,21,0.0029296875
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.0,SF1 + Branch-OSD-1,8192,2,0.000244140625
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.5,SF1 + Branch-OSD-1,8192,0,0.0
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.0,SF2 + Branch-OSD-1,2048,32,0.015625
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,2.5,SF2 + Branch-OSD-1,7168,16,0.002232142857142857
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.0,SF2 + Branch-OSD-1,8192,2,0.000244140625
+track1_PAC_128_64_zeroshot_sf2.json,"PAC(128,64)",Zero-shot,3.5,SF2 + Branch-OSD-1,8192,0,0.0
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.0,MR-ABP + OSD-1,3584,101,0.028180803571428572
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.5,MR-ABP + OSD-1,4096,18,0.00439453125
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,4.0,MR-ABP + OSD-1,4096,3,0.000732421875
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.0,OSD-2,3584,96,0.026785714285714284
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.5,OSD-2,4096,27,0.006591796875
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,4.0,OSD-2,4096,4,0.0009765625
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.0,Pure base,3584,130,0.03627232142857143
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.5,Pure base,4096,34,0.00830078125
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,4.0,Pure base,4096,5,0.001220703125
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.0,Pure SF1,3584,30,0.008370535714285714
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.5,Pure SF1,4096,7,0.001708984375
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,4.0,Pure SF1,4096,0,0.0
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.0,Pure SF2,3584,25,0.006975446428571429
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.5,Pure SF2,4096,7,0.001708984375
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,4.0,Pure SF2,4096,0,0.0
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.0,SF1 + Branch-OSD-1,3584,19,0.005301339285714286
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.5,SF1 + Branch-OSD-1,4096,5,0.001220703125
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,4.0,SF1 + Branch-OSD-1,4096,0,0.0
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.0,SF2 + Branch-OSD-1,3584,16,0.004464285714285714
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,3.5,SF2 + Branch-OSD-1,4096,5,0.001220703125
+track1_BCH_255_131_zeroshot_sf2.json,"BCH(255,131)",Zero-shot,4.0,SF2 + Branch-OSD-1,4096,0,0.0
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,2.75,MR-ABP + OSD-1,2048,108,0.052734375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.0,MR-ABP + OSD-1,4096,106,0.02587890625
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.25,MR-ABP + OSD-1,4096,50,0.01220703125
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.5,MR-ABP + OSD-1,4096,23,0.005615234375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.75,MR-ABP + OSD-1,4096,6,0.00146484375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,2.75,OSD-2,2048,106,0.0517578125
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.0,OSD-2,4096,99,0.024169921875
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.25,OSD-2,4096,60,0.0146484375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.5,OSD-2,4096,34,0.00830078125
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.75,OSD-2,4096,10,0.00244140625
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,2.75,Pure base,2048,167,0.08154296875
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.0,Pure base,4096,180,0.0439453125
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.25,Pure base,4096,94,0.02294921875
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.5,Pure base,4096,63,0.015380859375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.75,Pure base,4096,22,0.00537109375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,2.75,Pure SF1,2048,31,0.01513671875
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.0,Pure SF1,4096,28,0.0068359375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.25,Pure SF1,4096,15,0.003662109375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.5,Pure SF1,4096,9,0.002197265625
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.75,Pure SF1,4096,2,0.00048828125
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,2.75,Pure SF2,2048,28,0.013671875
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.0,Pure SF2,4096,24,0.005859375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.25,Pure SF2,4096,15,0.003662109375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.5,Pure SF2,4096,9,0.002197265625
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.75,Pure SF2,4096,2,0.00048828125
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,2.75,SF1 + Branch-OSD-1,2048,26,0.0126953125
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.0,SF1 + Branch-OSD-1,4096,18,0.00439453125
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.25,SF1 + Branch-OSD-1,4096,11,0.002685546875
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.5,SF1 + Branch-OSD-1,4096,7,0.001708984375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.75,SF1 + Branch-OSD-1,4096,1,0.000244140625
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,2.75,SF2 + Branch-OSD-1,2048,21,0.01025390625
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.0,SF2 + Branch-OSD-1,4096,16,0.00390625
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.25,SF2 + Branch-OSD-1,4096,11,0.002685546875
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.5,SF2 + Branch-OSD-1,4096,7,0.001708984375
+paper_gap_benchmarks.json,"BCH(255,131)",Fine-tuned,3.75,SF2 + Branch-OSD-1,4096,1,0.000244140625

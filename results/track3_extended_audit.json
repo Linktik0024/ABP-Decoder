@@ -1,0 +1,265 @@
+{
+  "shortened_ood": {
+    "BG1_Z32_sh8_d13": {
+      "cn_deg_hist": {
+        "2": 2,
+        "3": 8,
+        "4": 13,
+        "5": 7,
+        "6": 11,
+        "7": 1,
+        "13": 4
+      },
+      "curve": [
+        {
+          "ebn0_db": 2.0,
+          "direct_ber": 0.0125558041036129,
+          "direct_bler": 0.95703125,
+          "coarse_2step_ber": 0.013680594973266125,
+          "coarse_2step_bler": 0.9609375,
+          "fine_cn_curriculum_ber": 0.0120675228536129,
+          "fine_cn_curriculum_bler": 0.921875,
+          "nms6_ber": 0.00011335100862197578,
+          "nms6_bler": 0.0078125
+        },
+        {
+          "ebn0_db": 2.5,
+          "direct_ber": 0.00456891767680645,
+          "direct_bler": 0.70703125,
+          "coarse_2step_ber": 0.005214146338403225,
+          "coarse_2step_bler": 0.77734375,
+          "fine_cn_curriculum_ber": 0.0043160575442016125,
+          "fine_cn_curriculum_bler": 0.67578125,
+          "nms6_ber": 0.0,
+          "nms6_bler": 0.0
+        },
+        {
+          "ebn0_db": 3.0,
+          "direct_ber": 0.0016653878847137094,
+          "direct_bler": 0.41796875,
+          "coarse_2step_ber": 0.0017264230409637094,
+          "coarse_2step_bler": 0.46875,
+          "fine_cn_curriculum_ber": 0.0011771066347137094,
+          "fine_cn_curriculum_bler": 0.359375,
+          "nms6_ber": 0.0,
+          "nms6_bler": 0.0
+        }
+      ]
+    },
+    "BG1_Z32_sh5_d16": {
+      "cn_deg_hist": {
+        "3": 3,
+        "4": 16,
+        "5": 11,
+        "6": 7,
+        "7": 4,
+        "8": 1,
+        "15": 3,
+        "16": 1
+      },
+      "curve": [
+        {
+          "ebn0_db": 2.0,
+          "direct_ber": 0.008013556711375713,
+          "direct_bler": 0.90625,
+          "coarse_2step_ber": 0.00840849056839943,
+          "coarse_2step_bler": 0.9375,
+          "fine_cn_curriculum_ber": 0.00807100161910057,
+          "fine_cn_curriculum_bler": 0.92578125,
+          "nms6_ber": 2.8722426577587612e-05,
+          "nms6_bler": 0.0078125
+        },
+        {
+          "ebn0_db": 2.5,
+          "direct_ber": 0.0025850182864814997,
+          "direct_bler": 0.65234375,
+          "coarse_2step_ber": 0.002692727604880929,
+          "coarse_2step_bler": 0.6640625,
+          "fine_cn_curriculum_ber": 0.0021470014471560717,
+          "fine_cn_curriculum_bler": 0.58984375,
+          "nms6_ber": 0.0,
+          "nms6_bler": 0.0
+        },
+        {
+          "ebn0_db": 3.0,
+          "direct_ber": 0.0006965188658796251,
+          "direct_bler": 0.21484375,
+          "coarse_2step_ber": 0.0006031709490343928,
+          "coarse_2step_bler": 0.2421875,
+          "fine_cn_curriculum_ber": 0.0005385454860515893,
+          "fine_cn_curriculum_bler": 0.2109375,
+          "nms6_ber": 0.0,
+          "nms6_bler": 0.0
+        }
+      ]
+    },
+    "BG1_Z32_sh3_d18": {
+      "cn_deg_hist": {
+        "3": 2,
+        "4": 8,
+        "5": 19,
+        "6": 4,
+        "7": 6,
+        "8": 3,
+        "16": 1,
+        "17": 3
+      },
+      "curve": [
+        {
+          "ebn0_db": 2.0,
+          "direct_ber": 0.00841000210493803,
+          "direct_bler": 0.890625,
+          "coarse_2step_ber": 0.00865414272993803,
+          "coarse_2step_bler": 0.8828125,
+          "fine_cn_curriculum_ber": 0.00839715264737606,
+          "fine_cn_curriculum_bler": 0.8828125,
+          "nms6_ber": 7.709703641012311e-05,
+          "nms6_bler": 0.01953125
+        },
+        {
+          "ebn0_db": 2.5,
+          "direct_ber": 0.0020237972494214773,
+          "direct_bler": 0.53515625,
+          "coarse_2step_ber": 0.002036646706983447,
+          "coarse_2step_bler": 0.51953125,
+          "fine_cn_curriculum_ber": 0.0020880447700619698,
+          "fine_cn_curriculum_bler": 0.51953125,
+          "nms6_ber": 0.0,
+          "nms6_bler": 0.0
+        },
+        {
+          "ebn0_db": 3.0,
+          "direct_ber": 0.0004111842135898769,
+          "direct_bler": 0.19140625,
+          "coarse_2step_ber": 0.0005718030733987689,
+          "coarse_2step_bler": 0.2421875,
+          "fine_cn_curriculum_ber": 0.0003662109375,
+          "fine_cn_curriculum_bler": 0.171875,
+          "nms6_ber": 0.0,
+          "nms6_bler": 0.0
+        }
+      ]
+    },
+    "BG1_Z64_sh5_d16": {
+      "cn_deg_hist": {
+        "3": 3,
+        "4": 16,
+        "5": 11,
+        "6": 7,
+        "7": 4,
+        "8": 1,
+        "15": 3,
+        "16": 1
+      },
+      "curve": [
+        {
+          "ebn0_db": 2.0,
+          "direct_ber": 0.008203842677175999,
+          "direct_bler": 1.0,
+          "coarse_2step_ber": 0.008656221441924572,
+          "coarse_2step_bler": 0.9921875,
+          "fine_cn_curriculum_ber": 0.008318732492625713,
+          "fine_cn_curriculum_bler": 0.99609375,
+          "nms6_ber": 9.693818719824776e-05,
+          "nms6_bler": 0.0078125
+        },
+        {
+          "ebn0_db": 2.5,
+          "direct_ber": 0.0024126837961375713,
+          "direct_bler": 0.8359375,
+          "coarse_2step_ber": 0.002588608767837286,
+          "coarse_2step_bler": 0.8828125,
+          "fine_cn_curriculum_ber": 0.0023480583913624287,
+          "fine_cn_curriculum_bler": 0.8125,
+          "nms6_ber": 0.0,
+          "nms6_bler": 0.0
+        },
+        {
+          "ebn0_db": 3.0,
+          "direct_ber": 0.0005457260995171964,
+          "direct_bler": 0.3984375,
+          "coarse_2step_ber": 0.0005672679399140179,
+          "coarse_2step_bler": 0.3984375,
+          "fine_cn_curriculum_ber": 0.00046673943870700896,
+          "fine_cn_curriculum_bler": 0.34375,
+          "nms6_ber": 0.0,
+          "nms6_bler": 0.0
+        }
+      ]
+    },
+    "BG1_Z32_R3/4_sh5_d16": {
+      "cn_deg_hist": {
+        "3": 1,
+        "6": 1,
+        "7": 2,
+        "8": 1,
+        "15": 3,
+        "16": 1
+      },
+      "curve": [
+        {
+          "ebn0_db": 3.0,
+          "direct_ber": 0.012494255788624287,
+          "direct_bler": 0.84765625,
+          "coarse_2step_ber": 0.012788660824298859,
+          "coarse_2step_bler": 0.875,
+          "fine_cn_curriculum_ber": 0.012171127833425999,
+          "fine_cn_curriculum_bler": 0.8671875,
+          "nms6_ber": 0.0010052849538624287,
+          "nms6_bler": 0.0703125
+        },
+        {
+          "ebn0_db": 3.5,
+          "direct_ber": 0.0031594668980687857,
+          "direct_bler": 0.453125,
+          "coarse_2step_ber": 0.003496955381706357,
+          "coarse_2step_bler": 0.50390625,
+          "fine_cn_curriculum_ber": 0.003338982118293643,
+          "fine_cn_curriculum_bler": 0.46484375,
+          "nms6_ber": 0.0,
+          "nms6_bler": 0.0
+        },
+        {
+          "ebn0_db": 4.0,
+          "direct_ber": 0.0006749770254828036,
+          "direct_bler": 0.16015625,
+          "coarse_2step_ber": 0.0006606157985515893,
+          "coarse_2step_bler": 0.15625,
+          "fine_cn_curriculum_ber": 0.0006893382524140179,
+          "fine_cn_curriculum_bler": 0.1640625,
+          "nms6_ber": 0.0,
+          "nms6_bler": 0.0
+        }
+      ]
+    }
+  },
+  "iterative_refresh_z64": [
+    {
+      "ebn0_db": 2.0,
+      "T1_ber": 0.019187234342098236,
+      "T1_bler": 1.0,
+      "T2_ber": 0.002813166007399559,
+      "T2_bler": 0.8671875,
+      "T3_ber": 0.0011208273936063051,
+      "T3_bler": 0.5703125
+    },
+    {
+      "ebn0_db": 2.5,
+      "T1_ber": 0.0066306376829743385,
+      "T1_bler": 0.9921875,
+      "T2_ber": 0.000693581358063966,
+      "T2_bler": 0.5625,
+      "T3_ber": 0.000255237944656983,
+      "T3_bler": 0.25
+    },
+    {
+      "ebn0_db": 3.0,
+      "T1_ber": 0.00213623046875,
+      "T1_bler": 0.921875,
+      "T2_ber": 0.00014981356798671186,
+      "T2_bler": 0.171875,
+      "T3_ber": 2.7743253667722456e-05,
+      "T3_bler": 0.0390625
+    }
+  ]
+}
